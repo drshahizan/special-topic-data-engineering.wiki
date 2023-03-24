@@ -2,7 +2,7 @@
 
 | No | Topic | Group |  Project | 
 | ----- | ----- | ------ | :------: | 
-| 1 | Social media monitoring tool | Gadgeteen | |
+| 1 | [Social media monitoring tool](https://github.com/drshahizan/special-topic-data-engineering/tree/main/project/proposal/Gadgeteen) | Gadgeteen | |
 | 2 | E-commerce analytics dashboard | Regex | |
 | 3 | Customer segmentation tool | DataSphere | |
 | 4 | Fraud detection dashboard | DataAce | |
